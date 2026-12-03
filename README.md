@@ -23,9 +23,13 @@ to close it.
   bar with their names at the left. Or pick a single track from the menu.
 - Shows the notes from every unmuted MIDI clip on the track's active playlist, quantized to the
   grid you choose (1/4 to 1/32). Muted notes and notes outside a clip's bounds are left out.
-- Picks treble, bass or grand staff from the notes' range (split at middle C), with up to two
-  voices per staff so held notes under moving parts read cleanly. Notes are tied across beats
-  and bar lines.
+- Written to be read, not just to match the MIDI: notes go to the left hand (bass staff) or
+  right hand (treble staff) by where each hand has been playing, not at a fixed split point.
+  A note held on, or left ringing as with the sustain pedal, ends where that hand's next note
+  starts. Notes played three to a beat are written as triplets. Ties appear only where a length
+  cannot be written as one note or crosses a bar line.
+- A melody (one note at a time) or a track that fits one hand's range gets a single treble or
+  bass staff, however wide the melody goes.
 - Follows the session's time signatures and key signatures, including changes.
 - The bars run along one line that scrolls sideways. The red playhead follows the transport and
   scrolls while playing; click the score to move the playhead there.
@@ -44,9 +48,9 @@ Open it from **Add Ons > Windows > Score View** while a session is open.
 
 ## Not supported yet
 
-- Tuplets
+- Tuplets other than triplets
 - Drum notation
-- More than two voices per staff (extra lines are tied through a shared voice)
+- Separate voices on one staff (a melody and a held note under it are written as one line)
 
 ## Credits
 
