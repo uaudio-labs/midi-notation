@@ -5,6 +5,21 @@ A LUNA Add On that shows your MIDI as standard notation, live, while you work. I
 
 Requires LUNA 3.1.1 or later.
 
+### MIDI Notation
+
+An editor that follows the tracks selected in LUNA and writes their MIDI out as you play or
+edit, with a playhead that follows playback. Piano parts are split between the hands on a
+grand staff, with clean rhythms and triplets.
+
+![MIDI Notation showing a piano part on a grand staff](screenshot-com.uaudio.midi_notation.png)
+
+### Score View
+
+The same notation laid out on Letter or A4 pages, with a title, a tempo marking and your choice
+of staff size, ready to print or save as a PDF.
+
+![Score View: a one-page score titled Morning Walk](screenshot-com.uaudio.score_view.png)
+
 ## Install
 
 1. Download `midi-notation.lunaaddon` from the latest release on this repository's
